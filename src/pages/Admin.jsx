@@ -897,7 +897,7 @@ export default function Admin() {
                 className="admin-input"
                 value={usernameInput}
                 onChange={(e) => setUsernameInput(e.target.value)}
-                placeholder="e.g. khairi"
+                placeholder="e.g. jembuy"
                 required
                 autoFocus
               />
