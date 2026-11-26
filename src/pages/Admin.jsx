@@ -937,7 +937,7 @@ export default function Admin() {
                 className="text-xs font-mono text-terminal-prompt underline hover:text-black"
               >
                 {authMode === 'login'
-                  ? 'Forgot password? Reset admin credentials'
+                  ? ''
                   : '← Return to standard login'}
               </button>
             </div>
